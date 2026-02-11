@@ -1,0 +1,23 @@
+{
+  "name": "todoist-sync",
+  "displayName": "Todoist Sync",
+  "version": "1.0.0",
+  "description": "Sync Todoist tasks into Drift. View, create, and complete tasks from your workstreams.",
+  "author": "Will Brazil",
+  "type": "integration",
+  "integrations": ["todoist"],
+  "canvases": {
+    "nav-sidebar": {
+      "component": "components/NavSection.tsx",
+      "label": "Todoist",
+      "icon": "check-square",
+      "priority": 50
+    }
+  },
+  "store": {
+    "keywords": ["todoist", "tasks", "todo", "productivity"],
+    "icon": "check-square",
+    "category": "productivity",
+    "driftCompat": ">=0.8.0"
+  }
+}

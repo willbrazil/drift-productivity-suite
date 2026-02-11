@@ -1,0 +1,26 @@
+{
+  "name": "focus-mode",
+  "displayName": "Focus Mode",
+  "version": "1.0.0",
+  "description": "Combines focus timing with task blocking. Pick tasks from Todoist, start a focus session, and track progress.",
+  "author": "Will Brazil",
+  "type": "plugin",
+  "integrations": ["todoist"],
+  "canvases": {
+    "nav-sidebar": {
+      "component": "components/NavSection.tsx",
+      "label": "Focus Mode",
+      "icon": "target",
+      "priority": 45
+    }
+  },
+  "store": {
+    "keywords": ["focus", "productivity", "timer", "deep-work"],
+    "icon": "target",
+    "category": "productivity",
+    "driftCompat": ">=0.8.0",
+    "dependencies": {
+      "integrations": ["todoist"]
+    }
+  }
+}
